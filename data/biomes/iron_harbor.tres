@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "iron_harbor"
+music = "music_ih"
+water = "harbor"
+sceneries = {"docks": {"near": ["t_ih_slab_0", "t_ih_slab_1", "t_ih_slab_2", "t_ih_slab_0", "t_ih_oil"], "rare": ["t_ih_asphalt"], "far": ["t_ih_cont_0", "t_ih_cont_1", "t_ih_cont_2", "t_ih_asphalt"], "far_b": ["t_ih_slab_0", "t_ih_slab_1", "t_ih_asphalt_b"], "far_clear": 44, "clump_tiles": true, "props": ["ih_container_r", "ih_container_b", "ih_crates", "ih_container_y", "ih_bollards", "ih_crane", "ih_container_g", "ih_crates"], "tries": 3, "skip": 2, "band": false, "shores": ["quay", "quay", "steel", "quay"]}, "works": {"near": ["t_ih_asphalt", "t_ih_asphalt_b", "t_ih_slab_1", "t_ih_oil"], "rare": ["t_ih_slab_2"], "far": ["t_ih_roof_0", "t_ih_roof_1", "t_ih_roof_2"], "far_b": ["t_ih_asphalt", "t_ih_slab_2", "t_ih_asphalt_b"], "far_clear": 40, "clump_tiles": true, "props": ["ih_tank", "ih_warehouse", "ih_tank", "ih_crates", "ih_container_b", "ih_tank"], "tries": 3, "skip": 2, "band": false, "shores": ["steel", "riprap", "quay", "riprap"]}}
+skins = {"boat": "boat_ih", "deep_edge_l": "deep_edge_ih_l", "deep_edge_r": "deep_edge_ih_r"}
+bridge = {"road": "/", "road_dark": "m", "plank_dark": "m", "plank": "n", "plank_gap": "3", "plank_lit": "p", "rail": "o", "post": "p", "tower_dark": "/", "tower": ":", "tower_mid": ";", "tower_lit": "="}
+final_bridge = {"deck_dark": "m", "deck": "3", "deck_lit": "5", "deck_mid": "4", "stone": ";", "stone_dark": ":", "road": "/", "fortified": true}
+island = {"tiles": ["t_ih_slab_0", "t_ih_slab_1"], "props": ["ih_bollards", "ih_crates"], "shore": "riprap"}
+map_land = ":"
+map_water = "a"
+structures = {"deck": "j", "deck_dark": "i", "post": "R", "lit": "S"}

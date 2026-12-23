@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "green_valley"
+music = "river"
+water = "river"
+sceneries = {"meadow": {"mode": "meadow"}, "forest": {"mode": "forest"}}
+island = {"tiles": ["t_grass_0", "t_grass_1", "t_grass_2", "t_grass_3"], "props": ["tree", "bush", "tree_b", "rock"], "shore": "grass"}
+map_land = "f"
+map_water = "b"

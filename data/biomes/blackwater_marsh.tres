@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "blackwater_marsh"
+music = "music_bm"
+water = "marsh"
+sceneries = {"marsh": {"near": ["t_bm_grass_0", "t_bm_grass_1", "t_bm_grass_2", "t_bm_grass_0"], "rare": ["t_bm_reeds", "t_bm_reeds_b"], "far": ["t_bm_reeds", "t_bm_reeds_b", "t_bm_grass_1"], "far_b": ["t_bm_grass_0", "t_bm_grass_1", "t_bm_grass_2"], "clump_tiles": false, "far_clear": 70, "props": ["bm_rushes", "bm_rushes", "bm_snag", "bm_pool", "bm_bush", "bm_willow_b", "bm_hut", "bm_stump", "bm_rushes", "bm_pool"], "tries": 3, "skip": 2, "band": false, "shores": ["rushes", "peat", "rushes", "mud"]}, "swamp": {"near": ["t_bm_grass_0", "t_bm_grass_1", "t_bm_grass_2"], "rare": ["t_bm_mud", "t_bm_peat"], "far": ["t_bm_willow_0", "t_bm_willow_1", "t_bm_willow_2"], "far_b": ["t_bm_swamp_0", "t_bm_swamp_1", "t_bm_swamp_2"], "far_clear": 32, "props": ["bm_willow", "bm_willow_b", "bm_snag", "bm_bush", "bm_willow", "bm_stump"], "tries": 5, "skip": 1, "band": true, "shores": ["peat", "rushes", "peat", "peat"]}}
+skins = {"boat": "boat_bm", "gun": "gun_bm", "gun_tell": "gun_bm_tell", "ripple_a": "ripple_bm_a", "ripple_b": "ripple_bm_b", "deep_edge_l": "deep_edge_bm_l", "deep_edge_r": "deep_edge_bm_r"}
+bridge = {"road": "i", "road_dark": "R", "plank": "i", "plank_gap": "R", "plank_lit": "j"}
+final_bridge = {"deck_dark": "m", "deck": "_", "deck_lit": "|", "deck_mid": "~", "road": "i"}
+island = {"tiles": ["t_bm_grass_0", "t_bm_grass_1", "t_bm_reeds", "t_bm_grass_2"], "props": ["bm_willow_b", "bm_rushes", "bm_snag", "bm_bush", "bm_rushes"], "shore": "rushes"}
+map_land = "|"
+map_water = "^"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "ember_basin"
+music = "assault"
+water = "ember"
+sceneries = {"ashland": {"near": ["t_eb_ash_0", "t_eb_ash_1", "t_eb_ash_2", "t_eb_ash_0", "t_eb_cinder"], "rare": ["t_eb_crust", "t_eb_cinder"], "far": ["t_eb_lava_0", "t_eb_lava_1", "t_eb_lava_2"], "far_b": ["t_eb_ash_1", "t_eb_crust", "t_eb_ash_2"], "far_clear": 80, "props": ["eb_boulder", "eb_snag", "eb_cone_b", "eb_boulder_b", "eb_scorch", "eb_snag", "eb_cone", "eb_boulder", "eb_spire"], "tries": 3, "skip": 2, "band": false, "shores": ["cinder", "basalt", "cinder", "cinder"]}, "lavafield": {"near": ["t_eb_ash_0", "t_eb_crust", "t_eb_ash_2", "t_eb_cinder"], "rare": ["t_eb_cinder"], "far": ["t_eb_flow_0", "t_eb_flow_1", "t_eb_flow_2"], "far_b": ["t_eb_obsidian_0", "t_eb_obsidian_1", "t_eb_obsidian_2"], "far_clear": 40, "props": ["eb_cone", "eb_spire", "eb_pool", "eb_boulder", "eb_cone_b", "eb_spire", "eb_snag"], "tries": 4, "skip": 2, "band": true, "shores": ["basalt", "basalt", "cinder", "basalt"]}}
+skins = {"boat": "boat_eb", "gun": "gun_eb", "gun_tell": "gun_eb_tell", "deep_edge_l": "deep_edge_eb_l", "deep_edge_r": "deep_edge_eb_r"}
+bridge = {"road": "I", "road_dark": "&", "plank_dark": "m", "plank": "&", "plank_gap": "m", "plank_lit": "I", "rail": "%", "post": "%", "tower_dark": "m", "tower": "&", "tower_mid": "I", "tower_lit": "%"}
+final_bridge = {"deck_dark": "m", "deck": "&", "deck_lit": "%", "deck_mid": "I", "stone": "I", "stone_dark": "&", "road": "&"}
+island = {"tiles": ["t_eb_ash_0", "t_eb_cinder", "t_eb_ash_1"], "props": ["eb_boulder", "eb_cone_b", "eb_boulder_b", "eb_snag"], "shore": "cinder"}
+map_land = "I"
+map_water = "+"

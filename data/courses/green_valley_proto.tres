@@ -1,0 +1,24 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/course_definition.gd" id="1_course"]
+
+[resource]
+script = ExtResource("1_course")
+id = "green_valley_proto"
+display_name = "SHORT TEST RIVER"
+description = "A QUICK 2 MINUTE RUN FOR TESTING"
+version = 1
+course_seed = 1944
+length_px = 12000.0
+launch_length_px = 1100.0
+launch_half_width = 100.0
+final_bridge_progress = 11400.0
+final_approach_px = 1000.0
+approach_half_width = 90.0
+max_bank_slope = 0.5
+min_half_width = 38.0
+bank_margin = 16.0
+checkpoint_spacing = 1500.0
+segment_weights = {"meander": 3, "narrow": 1, "s_curve": 2, "straight": 2}
+encounters = [{"type": "boat", "progress": 1400.0, "lane": 0.20, "dir": 1, "speed": 0.80}, {"type": "boat", "progress": 2048.9, "lane": 0.44, "dir": -1, "speed": 0.80}, {"type": "boat", "progress": 2717.2, "lane": -0.62, "dir": 1, "speed": 1.00}, {"type": "boat", "progress": 3219.0, "lane": -0.64, "dir": -1, "speed": 0.80}, {"type": "boat", "progress": 3833.0, "lane": -0.15, "dir": -1, "speed": 1.30}, {"type": "boat", "progress": 4264.1, "lane": 0.48, "dir": -1, "speed": 1.30}, {"type": "boat", "progress": 4684.6, "lane": -0.80, "dir": -1, "speed": 1.00}, {"type": "boat", "progress": 5312.2, "lane": 0.74, "dir": -1, "speed": 1.00}, {"type": "boat", "progress": 5784.8, "lane": 0.74, "dir": -1, "speed": 1.00}, {"type": "boat", "progress": 6465.9, "lane": 0.31, "dir": 1, "speed": 1.00}, {"type": "boat", "progress": 6852.8, "lane": -0.14, "dir": -1, "speed": 1.00}, {"type": "boat", "progress": 7253.6, "lane": -0.32, "dir": -1, "speed": 1.00}, {"type": "boat", "progress": 7654.8, "lane": -0.23, "dir": 1, "speed": 1.30}, {"type": "boat", "progress": 8257.6, "lane": -0.50, "dir": 1, "speed": 1.00}, {"type": "boat", "progress": 8655.8, "lane": 0.76, "dir": -1, "speed": 1.00}, {"type": "boat", "progress": 9306.2, "lane": -0.77, "dir": 1, "speed": 1.00}, {"type": "boat", "progress": 9806.6, "lane": 0.55, "dir": 1, "speed": 0.80}, {"type": "boat", "progress": 10413.1, "lane": 0.20, "dir": -1, "speed": 0.80}]
+fuel_gates = [{"progress": 3200.0, "lane": -0.2}, {"progress": 6500.0, "lane": 0.3}, {"progress": 9300.0, "lane": 0.0}]

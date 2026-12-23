@@ -1,0 +1,47 @@
+# Godot 4.2+ specific ignores
+~*.dll
+
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+*.tmp
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Export outputs
+*.exe
+# Uncomment if your project does not version PCK files as runtime dependencies.
+# *.pck
+
+# Exported builds (see exports/README.md)
+exports/*
+!exports/README.md
+
+# Release packages (tools/release/package_linux.sh)
+dist/
+
+# 0.13.0: the load-screen picture is read straight from the file when it is there
+# (0.26.7: an exported game has only the imported copy, which is used instead)
+assets/load_screen/*.import
+# 0.17.0: the music is read straight from the OGG files too
+assets/music/*.import
+
+# 0.27.1: PNG sprites are read straight from the files (an exported
+# game loads the imported copy instead)
+assets/sprites/*.import
+
+# Code-signing settings and secrets (tools/release/sign_windows.sh)
+tools/release/signing.env
+*.pfx
+*.p12

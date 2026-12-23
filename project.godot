@@ -1,0 +1,56 @@
+; Engine configuration file.
+; Pinned engine: Godot 4.7.2-stable (see docs/BUILD_PI500.md).
+
+config_version=5
+
+[application]
+
+config/name="A Bridge Too Far: River Assault"
+config/description="Top-down river assault arcade game for Raspberry Pi 500 and Windows."
+config/windows_native_icon="res://assets/icon/abtf.ico"
+config/version="1.2.2"
+run/main_scene="res://scenes/menus/load_screen.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+run/max_fps=0
+
+[audio]
+
+driver/output_latency=60
+
+[autoload]
+
+Palette="*res://scripts/services/palette.gd"
+PixelFont="*res://scripts/services/pixel_font.gd"
+Sprites="*res://scripts/services/sprite_bank.gd"
+Settings="*res://scripts/services/settings.gd"
+InputSetup="*res://scripts/services/input_setup.gd"
+Records="*res://scripts/services/records.gd"
+Sound="*res://scripts/services/sound.gd"
+App="*res://scripts/services/app.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/size/mode.windows=3
+window/stretch/mode="viewport"
+window/stretch/aspect="keep"
+window/stretch/scale_mode="integer"
+window/vsync/vsync_mode=1
+
+[physics]
+
+common/physics_ticks_per_second=60
+common/max_physics_steps_per_frame=8
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+gl_compatibility/fallback_to_gles=true
+textures/canvas_textures/default_texture_filter=0
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true
+environment/defaults/default_clear_color=Color(0.0509804, 0.0627451, 0.0941176, 1)

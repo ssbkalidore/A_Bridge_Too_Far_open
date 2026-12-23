@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "frostfall_river"
+music = "music_ff"
+water = "cold"
+sceneries = {"snowfield": {"near": ["t_ff_snow_0", "t_ff_snow_1", "t_ff_snow_2", "t_ff_snow_0", "t_ff_drift"], "rare": ["t_ff_tracks", "t_ff_stone"], "far": ["t_ff_drift", "t_ff_snow_1", "t_ff_snow_2"], "far_b": ["t_ff_stone", "t_ff_snow_0", "t_ff_drift"], "far_clear": 90, "props": ["ff_pine", "ff_pine_b", "ff_rock", "ff_bush", "ff_cabin", "ff_rock_b", "ff_pine", "ff_pine_big", "ff_bush"], "tries": 3, "skip": 2, "band": false, "shores": ["snow", "ice", "snow", "palestone"]}, "taiga": {"near": ["t_ff_snow_0", "t_ff_snow_2", "t_ff_drift"], "rare": ["t_ff_stone"], "far": ["t_ff_pines_0", "t_ff_pines_1", "t_ff_pines_2"], "far_b": ["t_ff_snowpine_0", "t_ff_snowpine_1", "t_ff_snowpine_2"], "far_clear": 34, "props": ["ff_pine", "ff_pine_b", "ff_pine_big", "ff_rock", "ff_pine", "ff_bush"], "tries": 5, "skip": 1, "band": true, "shores": ["snow", "palestone", "ice", "snow"]}}
+skins = {"boat": "boat_ff", "heli": "heli_ff", "heli_tell": "heli_ff_tell", "gun": "gun_ff", "gun_tell": "gun_ff_tell", "fighter": "fighter_ff", "fighter_tell": "fighter_ff_tell", "deep_edge_l": "deep_edge_ff_l", "deep_edge_r": "deep_edge_ff_r"}
+bridge = {"road": "#", "road_dark": "!", "plank_lit": "$", "tower_lit": "$", "snow": "$"}
+final_bridge = {"stone": "6", "stone_dark": "A", "road": "#", "snow": "$"}
+island = {"tiles": ["t_ff_snow_0", "t_ff_snow_1", "t_ff_drift"], "props": ["ff_pine", "ff_pine_b", "ff_rock"], "shore": "snow"}
+map_land = "#"
+map_water = "a"
+structures = {"deck": "6", "deck_dark": "B", "post": "7", "lit": "$"}

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "cascade_pass"
+music = "assault"
+water = "alpine"
+sceneries = {"alpine": {"near": ["t_cp_meadow_0", "t_cp_meadow_1", "t_cp_meadow_2", "t_cp_meadow_0"], "rare": ["t_cp_scree", "t_cp_slab"], "far": ["t_cp_pines_0", "t_cp_pines_1", "t_cp_pines_2"], "far_b": ["t_cp_meadow_1", "t_cp_meadow_2", "t_cp_slab"], "far_clear": 70, "props": ["cp_pine", "cp_flowers", "cp_boulder", "cp_larch", "cp_pine_b", "cp_chalet", "cp_flowers", "cp_boulder_b", "cp_pine"], "tries": 3, "skip": 2, "band": false, "shores": ["shingle", "granite", "shingle", "shingle"]}, "gorge": {"near": ["t_cp_slab", "t_cp_scree", "t_cp_meadow_1", "t_cp_slab"], "rare": ["t_cp_scree"], "far": ["t_cp_granite_0", "t_cp_granite_1", "t_cp_granite_2"], "far_b": ["t_cp_pines_0", "t_cp_pines_1", "t_cp_pines_2"], "far_clear": 30, "props": ["cp_boulder", "cp_tor", "cp_pine_b", "cp_boulder_b", "cp_larch", "cp_tor"], "tries": 4, "skip": 2, "band": true, "shores": ["granite", "granite", "shingle", "granite"]}}
+skins = {"gun": "gun_cp", "gun_tell": "gun_cp_tell"}
+bridge = {"road": "A", "road_dark": "B", "tower_dark": "7", "tower": "B", "tower_mid": "A", "tower_lit": "6"}
+final_bridge = {"deck_dark": "7", "deck": "B", "deck_lit": "6", "deck_mid": "A", "stone": "6", "stone_dark": "A", "road": "B"}
+island = {"tiles": ["t_cp_meadow_0", "t_cp_scree", "t_cp_meadow_2"], "props": ["cp_boulder", "cp_pine_b", "cp_boulder_b"], "shore": "shingle"}
+map_land = "P"
+map_water = "c"

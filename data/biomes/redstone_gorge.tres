@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "redstone_gorge"
+music = "music_rg"
+water = "river"
+sceneries = {"badlands": {"near": ["t_rg_sand_0", "t_rg_sand_1", "t_rg_sand_2"], "rare": ["t_rg_scrub", "t_rg_gravel", "t_rg_crack_b"], "far": ["t_rg_strata_0", "t_rg_strata_1", "t_rg_strata_2"], "far_b": ["t_rg_sand_0", "t_rg_sand_1", "t_rg_sand_2"], "far_clear": 90, "props": ["rg_scrub", "rg_scrub_b", "rg_boulder", "rg_thorn", "rg_boulder_b", "rg_juniper", "rg_adobe", "rg_scrub", "rg_pillar", "rg_thorn"], "tries": 3, "skip": 2, "band": false, "shores": ["redsand", "redsand", "redrock", "sand"]}, "canyon": {"near": ["t_rg_sand_0", "t_rg_sand_1", "t_rg_sand_2"], "rare": ["t_rg_gravel", "t_rg_crack"], "far": ["t_rg_cliff_0", "t_rg_cliff_1", "t_rg_cliff_2"], "far_b": ["t_rg_strata_0", "t_rg_strata_1", "t_rg_strata_2"], "far_clear": 30, "props": ["rg_boulder", "rg_boulder_b", "rg_pillar", "rg_scrub_b", "rg_boulder", "rg_thorn"], "tries": 4, "skip": 2, "band": true, "shores": ["redrock", "redrock", "redsand", "rocky"]}}
+skins = {"gun": "gun_rg", "gun_tell": "gun_rg_tell"}
+bridge = {"road": "]", "road_dark": "[", "tower_dark": "(", "tower": ")", "tower_mid": "[", "tower_lit": "]"}
+final_bridge = {"deck_dark": "(", "deck": ")", "deck_lit": "]", "deck_mid": "[", "stone": "[", "stone_dark": ")", "road": "]"}
+island = {"tiles": ["t_rg_sand_0", "t_rg_gravel", "t_rg_sand_1"], "props": ["rg_boulder", "rg_scrub", "rg_boulder_b", "rg_pillar"], "shore": "redrock"}
+map_land = "["
+map_water = "b"

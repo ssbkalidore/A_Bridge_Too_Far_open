@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/biome_definition.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+id = "emerald_delta"
+music = "assault"
+water = "delta"
+sceneries = {"jungle": {"near": ["t_ed_floor_0", "t_ed_floor_1", "t_ed_floor_2", "t_ed_floor_0", "t_ed_mud"], "rare": ["t_ed_mud", "t_ed_sand"], "far": ["t_ed_canopy_0", "t_ed_canopy_1", "t_ed_canopy_2"], "far_b": ["t_ed_palms_0", "t_ed_palms_1", "t_ed_palms_2"], "far_clear": 36, "props": ["ed_palm", "ed_fern", "ed_bush", "ed_palm_b", "ed_bloom", "ed_palm", "ed_fern", "ed_palm_c"], "tries": 5, "skip": 1, "band": true, "shores": ["mangrove", "mangrove", "mudbank", "mangrove"]}, "village": {"near": ["t_ed_floor_0", "t_ed_floor_1", "t_ed_floor_2", "t_ed_mud"], "rare": ["t_ed_sand", "t_ed_mud"], "far": ["t_ed_paddy", "t_ed_paddy", "t_ed_floor_2"], "far_b": ["t_ed_palms_0", "t_ed_palms_1", "t_ed_floor_1"], "far_clear": 80, "props": ["ed_palm", "ed_hut", "ed_palm_b", "ed_canoe", "ed_bloom", "ed_hut", "ed_palm_c", "ed_fern"], "tries": 3, "skip": 2, "band": false, "shores": ["mudbank", "mangrove", "mudbank", "mangrove"]}}
+skins = {"boat": "boat_ed", "gun": "gun_ed", "gun_tell": "gun_ed_tell", "deep_edge_l": "deep_edge_ed_l", "deep_edge_r": "deep_edge_ed_r", "ripple_a": "ripple_ed_a", "ripple_b": "ripple_ed_b"}
+bridge = {"road": "j", "road_dark": "i", "plank_dark": "R", "plank": "S", "plank_gap": "i", "plank_lit": "k", "rail": "k", "post": "i", "tower_dark": "R", "tower": "i", "tower_mid": "j", "tower_lit": "S"}
+final_bridge = {"deck_dark": "R", "deck": "i", "deck_lit": "S", "deck_mid": "j", "stone": "j", "stone_dark": "i", "road": "i"}
+island = {"tiles": ["t_ed_floor_0", "t_ed_floor_2", "t_ed_floor_1"], "props": ["ed_palm", "ed_fern", "ed_palm_b", "ed_bush"], "shore": "mudbank"}
+map_land = "f"
+map_water = "'"
