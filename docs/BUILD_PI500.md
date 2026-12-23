@@ -107,7 +107,9 @@ To update later: `cd ~/A_Bridge_Too_Far_open && git pull`.
 |---|---|---|
 | Steer | Left / Right | Left stick or D-pad |
 | Throttle up / down | Up / Down | RT / LT, RB / LB, D-pad up/down, or right stick |
-| Fire | Space (or Z) | A (south button), X also works |
+| Fire | Space (or Z) | A (south button) |
+| Bomb | X | B (right button) |
+| Chaff | C | X (left button) |
 | Pause | Esc or P | Start |
 | Debug overlay | F3 | Back / Select |
 | Fullscreen | F11 or Alt+Enter | (menu item) |

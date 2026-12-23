@@ -104,7 +104,9 @@ below can be changed in **Options > Controls**.
 |---|---|---|---|
 | Steer | Left / Right | A / D | Left stick or D-pad |
 | Throttle up / down | Up / Down | W / S | RB / LB, triggers, D-pad up/down, right stick |
-| Fire | Space (Z spare) | F (G spare) | A (X spare) |
+| Fire | Space (Z spare) | F (G spare) | A |
+| Bomb | X | E | B |
+| Chaff | C | R | X |
 | Pause | Esc (P spare) | T | Start |
 | Menus: select / back | Enter / Esc | | A or Start / B |
 | Initials: back a letter | Backspace | Q | B |
